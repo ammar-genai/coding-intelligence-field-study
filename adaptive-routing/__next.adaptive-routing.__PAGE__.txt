@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[7212,["234","static/chunks/app/adaptive-routing/page-2f8a38c985ff17d5.js"],"AdaptiveRouting"]
-3:I[484,[],"OutletBoundary"]
+2:I[3484,["234","static/chunks/app/adaptive-routing/page-6960da4f848adfc8.js"],"AdaptiveRouting"]
+3:I[5942,[],"OutletBoundary"]
 4:"$Sreact.suspense"
 :HL["/coding-intelligence-field-study/_next/static/css/832cc3be1a045f08.css","style"]
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/coding-intelligence-field-study/_next/static/css/832cc3be1a045f08.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"1Io7AX1CV5yY2kPtTk41b"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/coding-intelligence-field-study/_next/static/css/832cc3be1a045f08.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"GaZIr85yKA4DYfZFUomcj"}
 5:null

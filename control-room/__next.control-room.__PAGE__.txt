@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[4528,["148","static/chunks/app/control-room/page-b0e276e1b9c790f5.js"],"ControlRoom"]
-3:I[484,[],"OutletBoundary"]
+2:I[7552,["148","static/chunks/app/control-room/page-893b7cea213ae535.js"],"ControlRoom"]
+3:I[5942,[],"OutletBoundary"]
 4:"$Sreact.suspense"
 :HL["/coding-intelligence-field-study/_next/static/css/50f3aab33757ffb7.css","style"]
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/coding-intelligence-field-study/_next/static/css/50f3aab33757ffb7.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"1Io7AX1CV5yY2kPtTk41b"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/coding-intelligence-field-study/_next/static/css/50f3aab33757ffb7.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"GaZIr85yKA4DYfZFUomcj"}
 5:null
